@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Naman Tiwari</h1>
-<h3 align="center">AI Engineer @ Otsuka Corporation, Tokyo 🇯🇵 | LLMs · RAG · Agentic Systems</h3>
+<h3 align="center">AI Engineer @ Otsuka Corporation, Tokyo (JP) | LLMs · RAG · Agentic Systems</h3>
 
 <p align="center">
   <a href="https://linkedin.com/in/namantiwari" target="_blank">
